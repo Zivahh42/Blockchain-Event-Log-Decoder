@@ -1,0 +1,317 @@
+{
+  "total_logs_scanned": 43,
+  "unique_addresses": 13,
+  "unique_topic0": 16,
+  "top_addresses": [
+    [
+      "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      13
+    ],
+    [
+      "0xdac17f958d2ee523a2206206994597c13d831ec7",
+      5
+    ],
+    [
+      "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      5
+    ],
+    [
+      "0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c",
+      4
+    ],
+    [
+      "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+      4
+    ],
+    [
+      "0xf951e335afb289353dc249e82926178eac7ded78",
+      4
+    ],
+    [
+      "0x4e502ab1bb313b3c1311eb0d11b31a6b62988b86",
+      2
+    ],
+    [
+      "0xbd3fa81b58ba92a82136038b25adec7066af3155",
+      1
+    ],
+    [
+      "0x0a992d191deec32afe36203ad87d7d289a738f81",
+      1
+    ],
+    [
+      "0xf2614a233c7c3e7f08b1f887ba133a13f1eb2c55",
+      1
+    ],
+    [
+      "0xc36442b4a4522e871399cd717abdd847ab11fe88",
+      1
+    ],
+    [
+      "0x000000000022d473030f116ddee9f6b43ac78ba3",
+      1
+    ],
+    [
+      "0x39053d51b77dc0d36036fc1fcc8cb819df8ef37a",
+      1
+    ]
+  ],
+  "top_topic0": [
+    [
+      "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+      19
+    ],
+    [
+      "0x8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925",
+      10
+    ],
+    [
+      "0xab8530f87dc9b59234c4623bf917212bb2536d647574c8e7e5da92c2ede0c9f8",
+      1
+    ],
+    [
+      "0x1b2a7ff080b8cb6ff436ce0372e399692bbfb6d4ae5766fd8d58a7b8cc6142e6",
+      1
+    ],
+    [
+      "0x58200b4c34ae05ee816d710053fff3fb75af4395915d3d2a771b24aa10e3cc5d",
+      1
+    ],
+    [
+      "0x2db5ddd0b42bdbca0d69ea16f234a870a485854ae0d91f16643d6f317d8b8994",
+      1
+    ],
+    [
+      "0x458f5fa412d0f69b08dd84872b0215675cc67bc1d5b6fd93300a1c3878b86196",
+      1
+    ],
+    [
+      "0x00058a56ea94653cdf4f152d227ace22d4c00ad99e2a43f58cb7d9e3feb295f2",
+      1
+    ],
+    [
+      "0x2b627736bca15cd5381dcf80b0bf11fd197d01a037c52b927a881a10fb73ba61",
+      1
+    ],
+    [
+      "0x44c58d81365b66dd4b1a7f36c25aa97b8c71c361ee4937adc1a00000227db5dd",
+      1
+    ],
+    [
+      "0x4cf25bc1d991c17529c25213d3cc0cda295eeaad5f13f361969b12ea48015f90",
+      1
+    ],
+    [
+      "0x3115d1449a7b732c986cba18244e897a450f61e1bb8d589cd2e69e6c8924f9f7",
+      1
+    ],
+    [
+      "0xc6a377bfc4eb120024a8ac08eef205be16b817020812c73223e81d1bdb9708ec",
+      1
+    ],
+    [
+      "0x25b428dfde728ccfaddad7e29e4ac23c24ed7fd1a6e3e3f91894a9a073f5dfff",
+      1
+    ],
+    [
+      "0xe28a9e1df63912c0c77b586c53595df741cbbc554d6831e40f1b5453199a9630",
+      1
+    ],
+    [
+      "0xc3ee9f2e5fda98e8066a1f745b2df9285f416fe98cf2559cd21484b3d8743304",
+      1
+    ]
+  ],
+  "address_details": {
+    "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": {
+      "count": 13,
+      "top_topics": [
+        [
+          "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+          8
+        ],
+        [
+          "0x8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925",
+          4
+        ],
+        [
+          "0xab8530f87dc9b59234c4623bf917212bb2536d647574c8e7e5da92c2ede0c9f8",
+          1
+        ]
+      ],
+      "known": {
+        "name": "USDC",
+        "type": "token"
+      }
+    },
+    "0xdac17f958d2ee523a2206206994597c13d831ec7": {
+      "count": 5,
+      "top_topics": [
+        [
+          "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+          3
+        ],
+        [
+          "0x8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925",
+          2
+        ]
+      ],
+      "known": {
+        "name": "USDT",
+        "type": "token"
+      }
+    },
+    "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599": {
+      "count": 5,
+      "top_topics": [
+        [
+          "0x8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925",
+          3
+        ],
+        [
+          "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+          2
+        ]
+      ],
+      "known": {
+        "name": "WBTC",
+        "type": "token"
+      }
+    },
+    "0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c": {
+      "count": 4,
+      "top_topics": [
+        [
+          "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+          2
+        ],
+        [
+          "0x458f5fa412d0f69b08dd84872b0215675cc67bc1d5b6fd93300a1c3878b86196",
+          1
+        ],
+        [
+          "0x4cf25bc1d991c17529c25213d3cc0cda295eeaad5f13f361969b12ea48015f90",
+          1
+        ]
+      ],
+      "known": null
+    },
+    "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2": {
+      "count": 4,
+      "top_topics": [
+        [
+          "0x00058a56ea94653cdf4f152d227ace22d4c00ad99e2a43f58cb7d9e3feb295f2",
+          1
+        ],
+        [
+          "0x2b627736bca15cd5381dcf80b0bf11fd197d01a037c52b927a881a10fb73ba61",
+          1
+        ],
+        [
+          "0x44c58d81365b66dd4b1a7f36c25aa97b8c71c361ee4937adc1a00000227db5dd",
+          1
+        ],
+        [
+          "0x3115d1449a7b732c986cba18244e897a450f61e1bb8d589cd2e69e6c8924f9f7",
+          1
+        ]
+      ],
+      "known": null
+    },
+    "0xf951e335afb289353dc249e82926178eac7ded78": {
+      "count": 4,
+      "top_topics": [
+        [
+          "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+          2
+        ],
+        [
+          "0xe28a9e1df63912c0c77b586c53595df741cbbc554d6831e40f1b5453199a9630",
+          1
+        ],
+        [
+          "0x8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925",
+          1
+        ]
+      ],
+      "known": null
+    },
+    "0x4e502ab1bb313b3c1311eb0d11b31a6b62988b86": {
+      "count": 2,
+      "top_topics": [
+        [
+          "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+          1
+        ],
+        [
+          "0x25b428dfde728ccfaddad7e29e4ac23c24ed7fd1a6e3e3f91894a9a073f5dfff",
+          1
+        ]
+      ],
+      "known": null
+    },
+    "0xbd3fa81b58ba92a82136038b25adec7066af3155": {
+      "count": 1,
+      "top_topics": [
+        [
+          "0x1b2a7ff080b8cb6ff436ce0372e399692bbfb6d4ae5766fd8d58a7b8cc6142e6",
+          1
+        ]
+      ],
+      "known": null
+    },
+    "0x0a992d191deec32afe36203ad87d7d289a738f81": {
+      "count": 1,
+      "top_topics": [
+        [
+          "0x58200b4c34ae05ee816d710053fff3fb75af4395915d3d2a771b24aa10e3cc5d",
+          1
+        ]
+      ],
+      "known": null
+    },
+    "0xf2614a233c7c3e7f08b1f887ba133a13f1eb2c55": {
+      "count": 1,
+      "top_topics": [
+        [
+          "0x2db5ddd0b42bdbca0d69ea16f234a870a485854ae0d91f16643d6f317d8b8994",
+          1
+        ]
+      ],
+      "known": null
+    },
+    "0xc36442b4a4522e871399cd717abdd847ab11fe88": {
+      "count": 1,
+      "top_topics": [
+        [
+          "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+          1
+        ]
+      ],
+      "known": {
+        "name": "UniswapV3:NFTPositionManager",
+        "type": "dex"
+      }
+    },
+    "0x000000000022d473030f116ddee9f6b43ac78ba3": {
+      "count": 1,
+      "top_topics": [
+        [
+          "0xc6a377bfc4eb120024a8ac08eef205be16b817020812c73223e81d1bdb9708ec",
+          1
+        ]
+      ],
+      "known": null
+    },
+    "0x39053d51b77dc0d36036fc1fcc8cb819df8ef37a": {
+      "count": 1,
+      "top_topics": [
+        [
+          "0xc3ee9f2e5fda98e8066a1f745b2df9285f416fe98cf2559cd21484b3d8743304",
+          1
+        ]
+      ],
+      "known": null
+    }
+  }
+}
